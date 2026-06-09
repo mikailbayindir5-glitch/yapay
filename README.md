@@ -1,0 +1,2 @@
+# yapay
+yapay zeka
